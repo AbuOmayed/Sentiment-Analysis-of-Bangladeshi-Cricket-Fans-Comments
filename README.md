@@ -19,13 +19,11 @@ The BD-CricketSent dataset comprises **25,780 annotated comments** carefully cur
 * **ABSA Cricket Corpus:** 2,979 comments
 
 ### Class Distribution
-| Sentiment | Sample Count | Example Translation |
-| :--- | :--- | :--- |
-| **Positive** | 9,111 | "T Sports live coverage and scoreboard were amazing Best wishes" |
-| **Negative** | 9,089 | "Rishad Hossain seeing your batting in yesterdays match hurt me deeply" |
-| **Neutral** | 7,580 | "When and where will the Bangladesh vs Sri Lanka match take place" |
-
-*Note: The raw Bengali text undergoes regex-based cleaning to strip Latin characters, digits, and emojis, retaining only valid Bengali Unicode characters.*
+| Sentiment | Sample Count 
+| :--- | :--- |
+| **Positive** | 9,111 | 
+| **Negative** | 9,089 | 
+| **Neutral** | 7,580 | 
 
 ## Methodology
 The codebase evaluates thirteen pipelines using consistent data partitions and hyperparameter tuning:
