@@ -14,8 +14,8 @@ This repository includes scripts to reproduce the paper's experiments across thr
 
 ## Dataset
 The BD-CricketSent dataset comprises **25,780 annotated comments** carefully curated and filtered from three sources:
-* **Newly Scraped Facebook Data:** 5,149 comments
-* **Bangla Sports Sentiment Corpus:** 17,652 filtered cricket comments
+* **Newly Scraped Facebook Data:** 10,149 comments
+* **Bangla Sports Sentiment Corpus:** 12,652 filtered cricket comments
 * **ABSA Cricket Corpus:** 2,979 comments
 
 ### Class Distribution
