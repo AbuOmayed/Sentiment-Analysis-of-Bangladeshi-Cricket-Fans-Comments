@@ -1,6 +1,9 @@
 # BD-CricketSent: A Dataset for Sentiment Analysis of Bangladeshi Cricket Fans' Comments
 
-### Note: This dataset will be made publicly available upon the paper's publication (currently under peer review).
+### Dataset
+
+[![Dataset on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-omayed%2FBD--CricketSent-yellow)](https://huggingface.co/datasets/omayed/BD-CricketSent)
+
 
 This repository contains the official dataset and codebase for the paper **BD-CricketSent: A Dataset for Sentiment Analysis of Bangladeshi Cricket Fans' Comments**. It provides a comprehensive framework for evaluating sentiment analysis models on noisy, low-resource, and highly informal Bangla social media text.
 
